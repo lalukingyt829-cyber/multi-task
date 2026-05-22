@@ -4,11 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <title>Professional Web Design & SEO Agency | Grow Your Business Online</title>
-  <meta name="description" content="High quality SEO optimized landing page for web design, SEO services, and digital growth. Get more traffic, leads, and conversions." />
-  <meta name="keywords" content="web design, SEO services, digital marketing, landing page, website development" />
+  <title>Affordable Website Development Agency | SEO & Business Growth</title>
+  <meta name="description" content="Affordable website development agency offering professional websites, SEO, and digital growth solutions starting at ₹7999." />
   <meta name="robots" content="index, follow" />
-
   <link rel="canonical" href="https://youragency.com/" />
 
   <style>
@@ -20,21 +18,37 @@
     }
 
     body {
+      background: #f6f7fb;
+      color: #1f2937;
       line-height: 1.6;
-      color: #222;
-      background: #f9f9f9;
     }
 
     header {
       background: #0f172a;
       color: white;
-      padding: 15px 30px;
+      padding: 15px 25px;
       display: flex;
       justify-content: space-between;
       align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
     }
 
-    header nav a {
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: bold;
+    }
+
+    .logo img {
+      width: 35px;
+      height: 35px;
+      border-radius: 8px;
+    }
+
+    nav a {
       color: white;
       margin-left: 15px;
       text-decoration: none;
@@ -43,13 +57,13 @@
 
     .hero {
       background: url('https://images.unsplash.com/photo-1521737604893-d14cc237f11d') center/cover no-repeat;
-      height: 80vh;
+      height: 85vh;
       display: flex;
       align-items: center;
       justify-content: center;
       text-align: center;
-      color: white;
       position: relative;
+      color: white;
     }
 
     .hero::after {
@@ -59,28 +73,29 @@
       left: 0;
       width: 100%;
       height: 100%;
-      background: rgba(0,0,0,0.6);
+      background: rgba(0,0,0,0.65);
     }
 
     .hero-content {
       position: relative;
       z-index: 2;
-      max-width: 700px;
+      max-width: 750px;
     }
 
     .hero h1 {
-      font-size: 42px;
+      font-size: 44px;
       margin-bottom: 15px;
     }
 
     .btn {
       display: inline-block;
-      padding: 10px 20px;
       margin-top: 15px;
+      padding: 10px 18px;
       background: #38bdf8;
       color: black;
+      border-radius: 6px;
       text-decoration: none;
-      border-radius: 5px;
+      font-weight: bold;
     }
 
     section {
@@ -89,7 +104,7 @@
       margin: auto;
     }
 
-    .services {
+    .pricing {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
       gap: 20px;
@@ -97,21 +112,42 @@
 
     .card {
       background: white;
-      padding: 20px;
-      border-radius: 10px;
-      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      transition: 0.3s;
     }
 
-    .card img {
-      width: 100%;
-      border-radius: 10px;
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .price {
+      font-size: 24px;
+      font-weight: bold;
+      margin: 10px 0;
+      color: #0f172a;
+    }
+
+    ul {
+      margin-top: 10px;
+      padding-left: 18px;
+    }
+
+    ul li {
+      margin-bottom: 6px;
+    }
+
+    .highlight {
+      border: 2px solid #38bdf8;
     }
 
     footer {
       background: #0f172a;
       color: white;
-      padding: 40px 20px;
       text-align: center;
+      padding: 30px 15px;
+      margin-top: 40px;
     }
 
     footer a {
@@ -120,39 +156,20 @@
       text-decoration: none;
     }
 
-    .contact {
-      background: white;
-      padding: 30px;
-      border-radius: 10px;
-      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
-    }
-
-    input, textarea {
-      width: 100%;
-      padding: 10px;
-      margin-top: 10px;
-      margin-bottom: 15px;
-      border: 1px solid #ccc;
-      border-radius: 5px;
-    }
-
-    button {
-      background: #0f172a;
-      color: white;
-      padding: 10px 20px;
-      border: none;
-      cursor: pointer;
-    }
   </style>
 </head>
 
 <body>
 
 <header>
-  <div><strong>MyAgency</strong></div>
+  <div class="logo">
+    <img src="https://cdn-icons-png.flaticon.com/512/1006/1006771.png" alt="Agency Logo">
+    <span>WebGrow Agency</span>
+  </div>
+
   <nav>
     <a href="#services">Services</a>
-    <a href="#about">About</a>
+    <a href="#pricing">Pricing</a>
     <a href="#blog">Blog</a>
     <a href="#contact">Contact</a>
   </nav>
@@ -160,89 +177,82 @@
 
 <section class="hero">
   <div class="hero-content">
-    <h1>Grow Your Business with SEO & Web Design</h1>
-    <p>We build fast, modern and SEO optimized websites that rank on Google.</p>
-    <a class="btn" href="#contact">Get Started</a>
+    <h1>We Build Websites That Grow Your Business</h1>
+    <p>Professional, SEO optimized and affordable websites starting just at ₹7999.</p>
+    <a href="#pricing" class="btn">View Pricing</a>
   </div>
 </section>
 
-<section id="services">
-  <h2>Our Services</h2>
-  <div class="services">
+<section id="pricing">
+  <h2>Our Pricing Plans</h2>
+  <p>Choose a plan that fits your business needs.</p>
+
+  <div class="pricing">
 
     <div class="card">
-      <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c" alt="Website Design Service">
-      <h3>Website Design</h3>
-      <p>Modern and responsive website design for all devices.</p>
-      <a href="#contact">Learn More</a>
+      <h3>Beginning Plan</h3>
+      <div class="price">₹7999</div>
+      <ul>
+        <li>1 Page Website</li>
+        <li>Mobile Responsive Design</li>
+        <li>Basic SEO Setup</li>
+        <li>Contact Form</li>
+        <li>1 Revision</li>
+      </ul>
+    </div>
+
+    <div class="card highlight">
+      <h3>Premium Plan</h3>
+      <div class="price">₹9999</div>
+      <ul>
+        <li>5 Pages Website</li>
+        <li>Advanced SEO Optimization</li>
+        <li>Blog Setup</li>
+        <li>WhatsApp Integration</li>
+        <li>3 Revisions</li>
+      </ul>
     </div>
 
     <div class="card">
-      <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71" alt="SEO Optimization Service">
-      <h3>SEO Optimization</h3>
-      <p>Rank your website on Google with proven SEO strategies.</p>
-      <a href="#blog">Read Blog</a>
-    </div>
-
-    <div class="card">
-      <img src="https://images.unsplash.com/photo-1556761175-4b46a572b786" alt="Digital Marketing Service">
-      <h3>Digital Marketing</h3>
-      <p>Grow your audience with social media and ads.</p>
-      <a href="#contact">Contact Us</a>
+      <h3>VIP Plan</h3>
+      <div class="price">₹14999</div>
+      <ul>
+        <li>10+ Pages Website</li>
+        <li>Full SEO Optimization</li>
+        <li>Blog + CMS Setup</li>
+        <li>Speed Optimization</li>
+        <li>Unlimited Revisions (7 days)</li>
+        <li>Priority Support</li>
+      </ul>
     </div>
 
   </div>
-</section>
-
-<section id="about">
-  <h2>About Us</h2>
-  <p>
-    We are a professional digital agency focused on web development, SEO, and business growth.
-    Our goal is to help local businesses rank higher on search engines.
-  </p>
 </section>
 
 <section id="blog">
-  <h2>Latest Blog</h2>
+  <h2>Blog Section</h2>
   <ul>
     <li><a href="/blog/local-seo-guide.html">Local SEO Guide for Beginners</a></li>
-    <li><a href="/blog/hotel-website-design.html">Best Hotel Website Design Tips</a></li>
-    <li><a href="/blog/restaurant-marketing.html">Restaurant Marketing Strategies</a></li>
+    <li><a href="/blog/website-ranking-tips.html">How Websites Rank on Google</a></li>
+    <li><a href="/blog/modern-ui-trends.html">Modern UI Design Trends 2026</a></li>
   </ul>
 </section>
 
 <section id="contact">
   <h2>Contact Us</h2>
-  <div class="contact">
-    <form onsubmit="return submitForm()">
-      <input type="text" placeholder="Your Name" required />
-      <input type="email" placeholder="Your Email" required />
-      <textarea placeholder="Your Message" rows="5" required></textarea>
-      <button type="submit">Send Message</button>
-    </form>
-  </div>
+  <p>Get your website built today. Send us a message.</p>
+  <a class="btn" href="mailto:contact@webgrowagency.com">Email Us</a>
 </section>
 
 <footer>
-  <p>&copy; 2026 MyAgency. All rights reserved.</p>
+  <p>&copy; 2026 WebGrow Agency. All rights reserved.</p>
   <p>
-    <a href="#">Facebook</a>
     <a href="#">Instagram</a>
+    <a href="#">Facebook</a>
     <a href="#">LinkedIn</a>
     <a href="#">Twitter</a>
   </p>
 </footer>
-
-<script>
-  function submitForm() {
-    alert("Message sent successfully!");
-    return false;
-  }
-
-  document.addEventListener("DOMContentLoaded", function () {
-    console.log("SEO optimized landing page loaded");
-  });
-</script>
 
 </body>
 </html>
