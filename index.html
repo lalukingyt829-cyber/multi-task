@@ -1,109 +1,248 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <title>Grand Horizon Hotel | Luxury Stay & Best Rooms Booking</title>
-    <meta name="description" content="Stay at Grand Horizon Hotel. Book luxury rooms, suites, and enjoy premium hospitality with best amenities at affordable prices.">
-    <meta name="keywords" content="hotel, luxury hotel, hotel booking, best hotel, rooms, suites, stay, accommodation">
-    <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://www.grandhorizonhotel.com/">
+  <title>Professional Web Design & SEO Agency | Grow Your Business Online</title>
+  <meta name="description" content="High quality SEO optimized landing page for web design, SEO services, and digital growth. Get more traffic, leads, and conversions." />
+  <meta name="keywords" content="web design, SEO services, digital marketing, landing page, website development" />
+  <meta name="robots" content="index, follow" />
 
-    <!-- Open Graph -->
-    <meta property="og:title" content="Grand Horizon Hotel | Luxury Stay">
-    <meta property="og:description" content="Book luxury rooms and suites with premium hospitality and comfort.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://www.grandhorizonhotel.com/">
+  <link rel="canonical" href="https://youragency.com/" />
 
-    <!-- Schema Markup -->
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "Hotel",
-        "name": "Grand Horizon Hotel",
-        "url": "https://www.grandhorizonhotel.com/",
-        "description": "Luxury hotel offering premium rooms, suites, and hospitality services.",
-        "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "Central City Road",
-            "addressLocality": "City Center",
-            "addressCountry": "IN"
-        }
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
     }
-    </script>
+
+    body {
+      line-height: 1.6;
+      color: #222;
+      background: #f9f9f9;
+    }
+
+    header {
+      background: #0f172a;
+      color: white;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header nav a {
+      color: white;
+      margin-left: 15px;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    .hero {
+      background: url('https://images.unsplash.com/photo-1521737604893-d14cc237f11d') center/cover no-repeat;
+      height: 80vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: white;
+      position: relative;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.6);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 700px;
+    }
+
+    .hero h1 {
+      font-size: 42px;
+      margin-bottom: 15px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 10px 20px;
+      margin-top: 15px;
+      background: #38bdf8;
+      color: black;
+      text-decoration: none;
+      border-radius: 5px;
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    footer {
+      background: #0f172a;
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    footer a {
+      color: #38bdf8;
+      margin: 0 10px;
+      text-decoration: none;
+    }
+
+    .contact {
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 10px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    button {
+      background: #0f172a;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      cursor: pointer;
+    }
+  </style>
 </head>
 
 <body>
 
-    <header>
-        <h1>Grand Horizon Hotel</h1>
-        <p>Luxury Stay Experience with Comfort & Elegance</p>
+<header>
+  <div><strong>MyAgency</strong></div>
+  <nav>
+    <a href="#services">Services</a>
+    <a href="#about">About</a>
+    <a href="#blog">Blog</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
 
-        <nav>
-            <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#rooms">Rooms</a></li>
-                <li><a href="#services">Services</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
+<section class="hero">
+  <div class="hero-content">
+    <h1>Grow Your Business with SEO & Web Design</h1>
+    <p>We build fast, modern and SEO optimized websites that rank on Google.</p>
+    <a class="btn" href="#contact">Get Started</a>
+  </div>
+</section>
 
-    <main>
+<section id="services">
+  <h2>Our Services</h2>
+  <div class="services">
 
-        <section id="home">
-            <h2>Welcome to Grand Horizon Hotel</h2>
-            <p>Experience world-class hospitality, luxury rooms, and premium services designed for your comfort.</p>
-        </section>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c" alt="Website Design Service">
+      <h3>Website Design</h3>
+      <p>Modern and responsive website design for all devices.</p>
+      <a href="#contact">Learn More</a>
+    </div>
 
-        <section id="rooms">
-            <h2>Our Rooms</h2>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71" alt="SEO Optimization Service">
+      <h3>SEO Optimization</h3>
+      <p>Rank your website on Google with proven SEO strategies.</p>
+      <a href="#blog">Read Blog</a>
+    </div>
 
-            <article>
-                <h3>Deluxe Room</h3>
-                <p>Comfortable stay with modern amenities and beautiful interior.</p>
-            </article>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1556761175-4b46a572b786" alt="Digital Marketing Service">
+      <h3>Digital Marketing</h3>
+      <p>Grow your audience with social media and ads.</p>
+      <a href="#contact">Contact Us</a>
+    </div>
 
-            <article>
-                <h3>Executive Suite</h3>
-                <p>Spacious suite with premium facilities for business and leisure travelers.</p>
-            </article>
+  </div>
+</section>
 
-            <article>
-                <h3>Presidential Suite</h3>
-                <p>Ultimate luxury experience with top-class services and exclusive comfort.</p>
-            </article>
-        </section>
+<section id="about">
+  <h2>About Us</h2>
+  <p>
+    We are a professional digital agency focused on web development, SEO, and business growth.
+    Our goal is to help local businesses rank higher on search engines.
+  </p>
+</section>
 
-        <section id="services">
-            <h2>Our Services</h2>
-            <ul>
-                <li>Free Wi-Fi</li>
-                <li>24/7 Room Service</li>
-                <li>Restaurant & Bar</li>
-                <li>Conference Hall</li>
-                <li>Parking Facility</li>
-            </ul>
-        </section>
+<section id="blog">
+  <h2>Latest Blog</h2>
+  <ul>
+    <li><a href="/blog/local-seo-guide.html">Local SEO Guide for Beginners</a></li>
+    <li><a href="/blog/hotel-website-design.html">Best Hotel Website Design Tips</a></li>
+    <li><a href="/blog/restaurant-marketing.html">Restaurant Marketing Strategies</a></li>
+  </ul>
+</section>
 
-        <section id="about">
-            <h2>About Us</h2>
-            <p>Grand Horizon Hotel is dedicated to providing premium hospitality experience with comfort, safety, and luxury.</p>
-        </section>
+<section id="contact">
+  <h2>Contact Us</h2>
+  <div class="contact">
+    <form onsubmit="return submitForm()">
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea placeholder="Your Message" rows="5" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </div>
+</section>
 
-        <section id="contact">
-            <h2>Contact Us</h2>
-            <p>Email: info@grandhorizonhotel.com</p>
-            <p>Phone: +91 98765 43210</p>
-        </section>
+<footer>
+  <p>&copy; 2026 MyAgency. All rights reserved.</p>
+  <p>
+    <a href="#">Facebook</a>
+    <a href="#">Instagram</a>
+    <a href="#">LinkedIn</a>
+    <a href="#">Twitter</a>
+  </p>
+</footer>
 
-    </main>
+<script>
+  function submitForm() {
+    alert("Message sent successfully!");
+    return false;
+  }
 
-    <footer>
-        <p>&copy; 2026 Grand Horizon Hotel. All rights reserved.</p>
-    </footer>
+  document.addEventListener("DOMContentLoaded", function () {
+    console.log("SEO optimized landing page loaded");
+  });
+</script>
 
 </body>
 </html>
